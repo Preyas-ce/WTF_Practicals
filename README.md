@@ -1,2 +1,2 @@
 # WTF_Practicals
-Web Technology Framewrork Practicals 1–6.
+Web Technology Framework Practicals 1–6.
