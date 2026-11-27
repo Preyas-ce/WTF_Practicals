@@ -2,6 +2,3 @@ Practical 2 - GitHub Repository Link
 
 Main repository:
 https://github.com/Preyas-ce/WTF_Practicals
-
-Practical 2 folder:
-https://github.com/Preyas-ce/WTF_Practicals/tree/main/practical%202
